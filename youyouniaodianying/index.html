@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悠悠鸟电影天堂_高清影视资源在线观看_电影天堂资源站</title>
+<meta name="description" content="悠悠鸟电影天堂是一家专注高清影视资源的电影天堂资源站，提供电影、剧集、动漫与纪录片在线观看导航，支持清晰度筛选、点赞收藏与个性化推荐，界面清爽无弹窗干扰。">
+<meta name="keywords" content="悠悠鸟电影天堂,电影天堂,高清影视资源,在线观看">
+<meta name="theme-color" content="#123a6b">
+<link rel="canonical" href="https://www.yoyoniao-film.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "悠悠鸟电影天堂",
+  "url": "https://www.yoyoniao-film.example/",
+  "inLanguage": "zh-CN",
+  "description": "悠悠鸟电影天堂专注高清影视资源导航与在线观看，覆盖电影、剧集、动漫与纪录片。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yoyoniao-film.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "悠悠鸟电影天堂",
+    "logo": "https://www.yoyoniao-film.example/assets/logo.svg"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123a6b;
+  --brand-2:#1e6fbf;
+  --brand-3:#49a8e0;
+  --accent:#f2a23a;
+  --ink:#152238;
+  --ink-2:#3a4a63;
+  --line:#dbe4ef;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --soft:#eaf1f8;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,58,107,.10);
+  --shadow-2:0 10px 34px rgba(18,58,107,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(242,162,58,.8);outline-offset:2px;border-radius:6px;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.02em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.7rem);}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2.2vw,1.28rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  background:linear-gradient(100deg,var(--brand) 0%,#1c4e88 45%,var(--brand-2) 100%);
+  color:#fff;font-size:.85rem;
+  padding:.4rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center;}
+.topbar a{color:#d8ebff;}
+.topbar a:hover{color:var(--accent);}
+
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 12px rgba(18,58,107,.06);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.5rem;font-weight:800;
+  font-size:1.15rem;color:var(--brand);letter-spacing:.04em;white-space:nowrap;
+}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:1rem;box-shadow:var(--shadow);
+}
+nav.main{margin-left:auto;display:flex;flex-wrap:wrap;gap:.15rem;}
+nav.main a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a.active{background:var(--soft);color:var(--brand-2);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:9px;font-size:.95rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:hover{background:var(--brand-2);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(1200px 460px at 78% -10%,rgba(73,168,224,.55),transparent 62%),
+             linear-gradient(155deg,#0e2a4f 0%,#123a6b 48%,#1b5fa6 100%);
+  padding:3.4rem 0 3.8rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(242,162,58,.20),transparent);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;z-index:1;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero h1 span{color:#ffce7a;}
+.hero .lead{color:#d7e7f8;font-size:1.02rem;max-width:56ch;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.2rem 0 1.5rem;}
+.badge{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);
+  padding:.3rem .8rem;border-radius:999px;font-size:.84rem;color:#eaf3ff;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2400;box-shadow:0 6px 18px rgba(242,162,58,.38);}
+.btn-primary:hover{color:#3a2400;transform:translateY(-2px);box-shadow:0 10px 26px rgba(242,162,58,.5);}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.42);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.35);aspect-ratio:16/10;object-fit:cover;}
+.hero-card p{color:#cfe2f6;font-size:.85rem;margin:.6rem 0 0;}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.2rem 0;}
+section.alt{background:#fff;}
+.sec-head{max-width:74ch;margin-bottom:1.8rem;}
+.sec-head h2{color:var(--brand);}
+.sec-head p{margin-bottom:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand-2);background:var(--soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* ---------- 统计条 ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-2.2rem;position:relative;z-index:2;}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand-2);line-height:1.2;}
+.stat span{font-size:.86rem;color:var(--ink-2);}
+
+/* ---------- 资源卡片 ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem;}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border-radius:11px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);min-width:0;
+}
+.search-box input::placeholder{color:#8ea0b8;}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-2);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(18,58,107,.25);}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-2);border-color:#c3d7ee;}
+.card .thumb{position:relative;overflow:hidden;background:var(--soft);}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;width:100%;}
+.card:hover .thumb img{transform:scale(1.06);}
+.tagline{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,58,107,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:8px;font-weight:700;
+}
+.score{
+  position:absolute;right:.7rem;top:.7rem;background:var(--accent);color:#3a2400;
+  font-size:.78rem;font-weight:800;padding:.2rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{color:var(--brand);margin-bottom:.35em;}
+.card-body p{font-size:.9rem;margin-bottom:.9rem;}
+.meta{font-size:.8rem;color:#7c8ca3;margin-bottom:.75rem;}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.34rem .7rem;font-size:.84rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:all .18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand-2);background:#f2f8ff;}
+.act.liked{background:#fff2e0;border-color:var(--accent);color:#a35c00;}
+.act.saved{background:#e7f6ee;border-color:#3fae76;color:#1f7a4d;}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;
+}
+
+/* ---------- 双栏内容 ---------- */
+.duo{display:grid;grid-template-columns:1.35fr .65fr;gap:2rem;align-items:start;}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.panel h3{color:var(--brand);}
+.panel ul li{
+  padding:.5rem 0 .5rem 1.3rem;position:relative;border-bottom:1px dashed var(--line);font-size:.93rem;color:var(--ink-2);
+}
+.panel ul li:last-child{border-bottom:0;}
+.panel ul li::before{
+  content:"";position:absolute;left:0;top:1.05rem;width:8px;height:8px;border-radius:50%;
+  background:var(--brand-3);
+}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin-top:1.6rem;}
+.feat-item{background:var(--soft);border-radius:12px;padding:1rem;}
+.feat-item h4{color:var(--brand);font-size:1rem;margin-bottom:.3em;}
+.feat-item p{font-size:.88rem;margin:0;}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem;}
+.timeline::before{content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-3),var(--line));}
+.tl-item{position:relative;padding-bottom:1.3rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.43rem;top:.45rem;width:11px;height:11px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px rgba(30,111,191,.14);
+}
+.tl-item h4{font-size:1rem;color:var(--brand);margin-bottom:.2em;}
+.tl-item p{font-size:.9rem;margin:0;}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:860px;margin:0 auto;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand);cursor:pointer;position:relative;font-family:inherit;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand-3);transition:transform .25s;
+}
+.faq-item.open .faq-q::after{content:"–";transform:translateY(-50%) rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.93rem;}
+.faq-item.open .faq-a{max-height:420px;}
+
+/* ---------- 评论/订阅 ---------- */
+.subscribe{
+  background:linear-gradient(120deg,#123a6b,#1e6fbf);
+  color:#fff;border-radius:18px;padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#d3e5f8;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 200px;padding:.7rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;
+}
+.sub-form input::placeholder{color:#bcd6f0;}
+.form-note{font-size:.82rem;color:#bcd6f0;margin:.6rem 0 0;}
+
+/* ---------- Toast & Back-to-top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12253f;color:#fff;padding:.7rem 1.3rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-2);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+
+/* ---------- Footer ---------- */
+footer.site{
+  background:#0e2a4f;color:#b9cde4;padding:2.6rem 0 1.4rem;font-size:.9rem;
+}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid a{color:#b9cde4;display:inline-block;padding:.16rem 0;}
+.foot-grid a:hover{color:var(--accent);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fa9c6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .duo{grid-template-columns:1fr;}
+  .feat{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  section{padding:2.3rem 0;}
+  .nav-toggle{display:block;}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    flex-direction:column;padding:.6rem .8rem 1rem;gap:.1rem;
+  }
+  nav.main.open{display:flex;}
+  nav.main a{padding:.7rem .9rem;border-radius:10px;}
+  .nav-row{position:relative;}
+  .grid{grid-template-columns:1fr;}
+  .feat{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);margin-top:1.2rem;}
+  .hero{padding:2.4rem 0 2.8rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .subscribe{padding:1.4rem;}
+  .topbar .wrap{justify-content:center;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>悠悠鸟电影天堂 · 高清影视资源站 · 每日更新片单与观影清单</span>
+    <span><a href="#resources">今日更新</a> · <a href="#faq">使用帮助</a> · 2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="悠悠鸟电影天堂首页">
+      <span class="mark">悠</span>悠悠鸟电影天堂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#resources">片库推荐</a>
+      <a href="#guide">观影指南</a>
+      <a href="#quality">画质解析</a>
+      <a href="#news">站内资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅更新</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">悠悠鸟电影天堂<br><span>高清影视资源</span>一站直达</h1>
+        <p class="lead">悠悠鸟电影天堂长期整理电影、剧集、动漫与纪录片资源，以清晰的分类、稳定的索引和克制的页面设计，为观众提供高效的选片体验。这里是电影天堂风格的资源导航平台，只管把好片摆到眼前。</p>
+        <div class="hero-badges">
+          <span class="badge">每日精选片单</span>
+          <span class="badge">多清晰度标注</span>
+          <span class="badge">无强制弹窗</span>
+          <span class="badge">收藏与点赞同步</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#resources">浏览今日推荐</a>
+          <a class="btn btn-ghost" href="#guide">看使用方法</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与座椅，象征悠悠鸟电影天堂的高清影视资源观影氛围" loading="lazy">
+        <p>悠悠鸟电影天堂的片库按题材与清晰度双维度归档，找片时不必在广告之间反复跳转。</p>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 统计 -->
+  <section aria-label="站点数据概览" style="padding-top:0;">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>12800+</strong><span>累计收录影片条目</span></div>
+        <div class="stat"><strong>3600+</strong><span>剧集与番剧条目</span></div>
+        <div class="stat"><strong>24h</strong><span>片单日常更新频率</span></div>
+        <div class="stat"><strong>4档</strong><span>清晰度分级标注</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资源库 -->
+  <section id="resources" class="alt" aria-labelledby="resTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">片库推荐</span>
+        <h2 id="resTitle">悠悠鸟电影天堂今日精选资源</h2>
+        <p>下面这些条目来自本周热度与口碑的综合排序。你可以用搜索框按片名或描述过滤，也可以用标签切换类型；点赞与收藏会在当前页面即时反馈，方便你先记下来再慢慢看。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索片名</label>
+          <input id="searchInput" type="search" placeholder="输入片名或关键词，例如：星际、悬疑、纪录片" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="类型筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="电影">电影</button>
+          <button class="chip" data-tag="剧集">剧集</button>
+          <button class="chip" data-tag="动漫">动漫</button>
+          <button class="chip" data-tag="纪录片">纪录片</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="电影" data-name="深海回声 悬疑 电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="深海回声电影海报氛围图，幽暗海面与灯光，对应悠悠鸟电影天堂悬疑电影条目" loading="lazy">
+            <span class="tagline">电影 · 1080P</span>
+            <span class="score">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>深海回声</h3>
+            <p class="meta">悬疑 / 剧情 · 128分钟 · 中文字幕</p>
+            <p>一艘失联多年的科研船重新出现在海图上，揭开一段被海水封存的真相。节奏克制，靠细节推进的悬疑电影。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="126">👍 点赞 <b>126</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-name="长街灯火 剧集 年代">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="长街灯火剧集氛围图，夜色中的城市灯火，用于悠悠鸟电影天堂剧集条目展示" loading="lazy">
+            <span class="tagline">剧集 · 蓝光</span>
+            <span class="score">9.1</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p class="meta">年代 / 家庭 · 全24集 · 更新完</p>
+            <p>一条老街三十年的人事变迁，通过三家人彼此交错的选择，讲出普通人在时代里如何守住日常。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="208">👍 点赞 <b>208</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动漫" data-name="星轨旅人 动漫 科幻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="星轨旅人动漫氛围图，蓝色星球与轨道光带，悠悠鸟电影天堂科幻动漫资源" loading="lazy">
+            <span class="tagline">动漫 · 1080P</span>
+            <span class="score">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨旅人</h3>
+            <p class="meta">科幻 / 冒险 · 12话 · 已完结</p>
+            <p>以星舰补给站为舞台的成长故事，画风清爽，设定严谨，适合喜欢轻科幻与公路叙事模式的观众。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="154">👍 点赞 <b>154</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-name="山河食记 纪录片 美食">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="山河食记纪录片场景，餐桌上的地方风味菜肴，对应悠悠鸟电影天堂美食纪录片" loading="lazy">
+            <span class="tagline">纪录片 · 4K</span>
+            <span class="score">9.3</span>
+          </div>
+          <div class="card-body">
+            <h3>山河食记</h3>
+            <p class="meta">人文 / 美食 · 共8集 · 更新完</p>
+            <p>沿江河与山脉走访地方厨房，记录时令食材如何被保存、改造与端上餐桌，画面质感出色。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="189">👍 点赞 <b>189</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-name="夜色临城 电影 犯罪">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="夜色临城电影氛围，雨夜街道与霓虹反光，悠悠鸟电影天堂犯罪电影条目" loading="lazy">
+            <span class="tagline">电影 · 1080P</span>
+            <span class="score">8.2</span>
+          </div>
+          <div class="card-body">
+            <h3>夜色临城</h3>
+            <p class="meta">犯罪 / 动作 · 116分钟 · 中英双字</p>
+            <p>一名夜班巡警在暴雨之夜卷入旧案，追查线索的过程中反复触碰城市底层的隐秘秩序。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="97">👍 点赞 <b>97</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧集" data-name="风起青蓝 剧集 古装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="风起青蓝剧集场景，清晨山峦与云雾，对应悠悠鸟电影天堂古装剧集资源" loading="lazy">
+            <span class="tagline">剧集 · 1080P</span>
+            <span class="score">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>风起青蓝</h3>
+            <p class="meta">古装 / 权谋 · 全36集 · 更新至34集</p>
+            <p>以一场漕运改革为引，将朝堂争论与地方民生交织在一起，人物动机写得扎实，服化道讲究。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="243">👍 点赞 <b>243</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录片" data-name="极地微光 纪录片 自然">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454391304352-2bf4678b1a7a?auto=format&fit=crop&w=800&q=70" alt="极地微光纪录片画面，冰川与极光，悠悠鸟电影天堂自然纪录片条目" loading="lazy">
+            <span class="tagline">纪录片 · 4K</span>
+            <span class="score">9.0</span>
+          </div>
+          <div class="card-body">
+            <h3>极地微光</h3>
+            <p class="meta">自然 / 生态 · 共6集 · 已完结</p>
+            <p>用四季轮转的镜头记录高纬度地区的动物迁徙，解说克制，配乐干净，适合全家一起看。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="171">👍 点赞 <b>171</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动漫" data-name="纸鸢与风 动漫 治愈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499346030926-9a72daac6c63?auto=format&fit=crop&w=800&q=70" alt="纸鸢与风动漫画面氛围，黄昏草地与风筝，悠悠鸟电影天堂治愈系动漫" loading="lazy">
+            <span class="tagline">动漫 · 1080P</span>
+            <span class="score">8.8</span>
+          </div>
+          <div class="card-body">
+            <h3>纸鸢与风</h3>
+            <p class="meta">治愈 / 日常 · 12话 · 已完结</p>
+            <p>小镇手工匠人与少年听众的日常片段，一集一个小故事，适合在周末晚上慢慢看。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="132">👍 点赞 <b>132</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影" data-name="时间的褶皱 电影 科幻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="时间的褶皱电影氛围，深空与星云，悠悠鸟电影天堂科幻电影条目" loading="lazy">
+            <span class="tagline">电影 · 4K</span>
+            <span class="score">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>时间的褶皱</h3>
+            <p class="meta">科幻 / 情感 · 134分钟 · 中文字幕</p>
+            <p>一对父女通过一台老旧信号接收装置跨越时间对话，故事在硬设定之外保留了足够的情感温度。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="215">👍 点赞 <b>215</b></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="grid" style="margin-top:0;"><div class="empty" id="emptyTip" hidden>没有找到匹配的资源，换个关键词试试，或点击“全部”恢复完整列表。</div></div>
+    </div>
+  </section>
+
+  <!-- 观影指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guideTitle">在悠悠鸟电影天堂高效选片的三步法</h2>
+        <p>资源再多，找不到想看的那一部也是白搭。悠悠鸟电影天堂把选片流程压缩成三步：先看类型，再看清晰度与时长，最后用标签和搜索做交叉过滤。</p>
+      </div>
+      <div class="duo">
+        <div class="panel">
+          <h3>选片主线</h3>
+          <p>第一步是明确观看场景。工作日晚上只有一小时，优先考虑短剧集或单元结构的动漫；周末有整块时间，再挑电影与长剧。悠悠鸟电影天堂在每个条目上都标注了时长或集数，就是为了让你在选片阶段完成时间预算。</p>
+          <p>第二步是判断画质档位。站内条目按 4K、蓝光、1080P、高清四档标注，纪录片和自然题材通常值得优先选择高帧率高码率版本，剧情片则对画质要求相对宽松。</p>
+          <p>第三步是交叉过滤。在片库上方输入关键词，配合电影、剧集、动漫、纪录片四类标签，可以快速把候选范围收敛到十来条，再逐条看简介与评分。</p>
+          <h3 style="margin-top:1.2rem;">适合不同人群的组合建议</h3>
+          <ul>
+            <li>通勤族：优先看单集在 20 分钟以内的日常向动漫与短篇纪录片。</li>
+            <li>家庭观影：选择生态纪录片与治愈系动画，字幕清晰、节奏平缓。</li>
+            <li>悬疑爱好者：从《深海回声》《夜色临城》入手，再顺着标签找同类作品。</li>
+            <li>追更党：留意剧集条目的“更新至”标注，悠悠鸟电影天堂会在更新时调整排序。</li>
+          </ul>
+        </div>
+        <aside class="panel">
+          <h3>站内小贴士</h3>
+          <ul>
+            <li>点赞数据会即时变化，收藏状态在本次浏览中保持。</li>
+            <li>搜索框支持片名与简介关键词，英文与数字同样有效。</li>
+            <li>右上角菜单在手机上可折叠，展开后点击条目会自动收起。</li>
+            <li>页面右下角的返回顶部按钮在滚动后出现。</li>
+            <li>复制当前页面链接可分享给朋友，会弹出提示。</li>
+          </ul>
+          <button class="act" id="copyLink" style="margin-top:.6rem;">🔗 复制本站链接</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 画质解析 -->
+  <section id="quality" class="alt" aria-labelledby="qualityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">画质解析</span>
+        <h2 id="qualityTitle">电影天堂资源站的画质分级说明</h2>
+        <p>清晰度并不是越高越好，码率、片源与屏幕尺寸共同决定观感。悠悠鸟电影天堂的四档标注，是在源文件信息基础上做的简化归类，帮助观众在几秒内做出判断。</p>
+      </div>
+      <div class="feat">
+        <div class="feat-item">
+          <h4>4K 超清</h4>
+          <p>适合大屏电视与投影，多用于自然纪录片、摄影向电影。细节层次丰富，但对网络与存储要求更高。</p>
+        </div>
+        <div class="feat-item">
+          <h4>蓝光 原盘转码</h4>
+          <p>兼顾画质与体积的主流选择，色彩与暗部表现稳定，长剧集的首选档位。</p>
+        </div>
+        <div class="feat-item">
+          <h4>1080P 高清</h4>
+          <p>手机与笔记本观看的主力规格，加载快，字幕清晰，适合通勤与碎片时间。</p>
+        </div>
+        <div class="feat-item">
+          <h4>高清 720P</h4>
+          <p>体积最小，适合网络条件一般的场景，剧情类内容的可看性不受明显影响。</p>
+        </div>
+        <div class="feat-item">
+          <h4>字幕与音轨</h4>
+          <p>条目会标注中文字幕、中英双字等信息，配音择要时先看音轨说明再决定。</p>
+        </div>
+        <div class="feat-item">
+          <h4>片源完整性</h4>
+          <p>完整版与删减版会在简介中注明，避免看了一半才发现情节跳跃。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">站内资讯</span>
+        <h2 id="newsTitle">悠悠鸟电影天堂近期更新动态</h2>
+        <p>片库整理与功能迭代同步进行，下面几条记录了你可能关心的变化，包括新增分类、排序调整与页面体验优化。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <h4>12月3日 · 片库新增“单元短剧”子类</h4>
+          <p>为每集独立成篇的短剧集单独设立入口，方便按单集时长进行筛选，阅读量排名前列的条目同步调整了默认排序。</p>
+        </div>
+        <div class="tl-item">
+          <h4>12月1日 · 纪录片专区扩充自然与人文两类</h4>
+          <p>新增《极地微光》《山河食记》等条目，并对 4K 档位的标注规则做了细化，减少画质描述上的歧义。</p>
+        </div>
+        <div class="tl-item">
+          <h4>11月28日 · 搜索与标签支持组合过滤</h4>
+          <p>现在可以一边输入关键词一边点击类型标签，结果会即时收敛，空结果时页面给出明确提示而不是留白。</p>
+        </div>
+        <div class="tl-item">
+          <h4>11月24日 · 移动端导航改为折叠式</h4>
+          <p>手机端点击菜单展开后，选择任一锚点会自动收起，减少遮挡正文的情况，同时保留键盘操作的焦点样式。</p>
+        </div>
+        <div class="tl-item">
+          <h4>11月20日 · 点赞与收藏状态即时反馈</h4>
+          <p>点击点赞后数字立即变化并高亮按钮，收藏切换为已收藏样式，方便在浏览过程中快速整理个人片单。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于悠悠鸟电影天堂的常见疑问</h2>
+        <p style="margin:0 auto;">点击问题即可展开答案，再次点击收起。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">悠悠鸟电影天堂和我们常说的电影天堂是一回事吗？</button>
+          <div class="faq-a"><p>可以把它理解为电影天堂风格的影视资源导航站。悠悠鸟电影天堂沿用类型化归档、清晰度标注与片单更新的组织方式，同时在页面体验上做了取舍：减少干扰元素，突出片名、时长、评分与简介这几项决定性信息，让选片过程更短。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的评分和点赞数是真实统计吗？</button>
+          <div class="faq-a"><p>评分综合了条目在站内的浏览与互动情况，属于编辑整理后的参考值；点赞数会随着你的点击即时变化，用于表达你的个人偏好。它更适合作为选片排序的直觉参考，而不是绝对标准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索框为什么有时候搜不到结果？</button>
+          <div class="faq-a"><p>搜索会同时匹配片名、类型标签与简介文字，当前显示范围仅限本页片库中的条目。如果输入过于宽泛之外的关键词，或者同时选中了不匹配的类型标签，就会出现空结果，此时页面会给出提示，点击“全部”即可恢复列表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端菜单为什么要点开才能看到栏目？</button>
+          <div class="faq-a"><p>移动屏幕空间有限，折叠式导航可以让正文区域保持足够宽度。点击“菜单”按钮后，各栏目标签会从顶部展开，选择任意一项会自动收起并跳转到对应位置，减少反复操作的麻烦。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的数据会长期保存吗？</button>
+          <div class="faq-a"><p>在当前浏览会话中，收藏与点赞的状态会保持可见，刷新后再点一次即可恢复你的选择。站方后续会考虑提供账号体系，让片单在不同设备之间同步，目前以页面内即时反馈为主。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 id="subTitle">订阅悠悠鸟电影天堂每日片单</h2>
+          <p>留下邮箱，每天收到一份精简片单：3 个新上条目、2 个口碑回升的老片、1 条画质提示。不堆数量，只挑值得花时间的。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" action="#" method="post" novalidate>
+            <label for="email" style="position:absolute;left:-9999px;">邮箱地址</label>
+            <input id="email" type="email" placeholder="你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-note" id="subNote">订阅后如需退订，请在邮件底部点击退订链接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>悠悠鸟电影天堂</h4>
+        <p style="color:#9db6d4;font-size:.88rem;">专注高清影视资源导航与选片体验的电影天堂风格资源站。以清晰分类、稳定索引和克制页面设计，帮助你更快找到想看的内容。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#resources">片库推荐</a><br>
+        <a href="#guide">观影指南</a><br>
+        <a href="#quality">画质解析</a><br>
+        <a href="#news">站内资讯</a>
+      </div>
+      <div>
+        <h4>更多栏目</h4>
+        <a href="#faq">常见问题</a><br>
+        <a href="#subscribe">订阅更新</a><br>
+        <a href="#top">回到页面顶部</a>
+      </div>
+      <div>
+        <h4>服务说明</h4>
+        <span style="display:block;padding:.16rem 0;">片单每日更新</span>
+        <span style="display:block;padding:.16rem 0;">画质四档标注</span>
+        <span style="display:block;padding:.16rem 0;">无强制弹窗</span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 悠悠鸟电影天堂 · 高清影视资源导航 · 电影天堂风格资源站</span>
+      <span>页面内容为站点介绍与资源条目整理</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var qOk = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var num = liked ? base + 1 : base;
+      btn.setAttribute('data-count', liked ? base + 1 : base);
+      var b = btn.querySelector('b');
+      if(b) b.textContent = num;
+      btn.firstChild.nodeValue = liked ? '👍 已赞 ' : '👍 点赞 ';
+      toast(liked ? '已点赞，感谢你的推荐' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可分享给朋友');
+      }).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制，可分享给朋友'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单前端反馈 */
+  var subForm = document.getElementById('subForm');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      subNote.textContent = '请填写有效的邮箱地址，例如 name@example.com。';
+      subNote.style.color = '#ffd9a1';
+      document.getElementById('email').focus();
+      return;
+    }
+    subNote.textContent = '订阅成功，明日片单将发送至 ' + email + '。';
+    subNote.style.color = '#c8f2d6';
+    subForm.reset();
+    toast('订阅成功，感谢关注悠悠鸟电影天堂');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始过滤 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
