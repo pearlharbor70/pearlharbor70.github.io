@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天篷影院_私人影院加盟_家庭影院设计方案</title>
+<meta name="description" content="天篷影院专注私人影院与家庭影院整体方案，提供影音空间设计、声学处理、片源系统与加盟支持，打造沉浸式观影体验。">
+<meta name="keywords" content="天篷影院,私人影院,家庭影院,影院加盟,沉浸式观影">
+<meta name="theme-color" content="#1c2a4a">
+<link rel="canonical" href="https://www.tianpengyingyuan.example/">
+<meta property="og:title" content="天篷影院_私人影院加盟_家庭影院设计方案">
+<meta property="og:description" content="天篷影院专注私人影院与家庭影院整体方案，提供影音空间设计、声学处理、片源系统与加盟支持。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#1c2a4a;
+  --primary-2:#2a3f6b;
+  --accent:#d9a441;
+  --accent-2:#f0c775;
+  --bg:#f4f6fb;
+  --surface:#ffffff;
+  --surface-2:#eef1f8;
+  --text:#1b2233;
+  --muted:#5a6478;
+  --line:#dbe1ee;
+  --shadow:0 10px 30px rgba(28,42,74,.10);
+  --shadow-lg:0 22px 50px rgba(28,42,74,.18);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--accent);color:#1b2233;
+  padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0;font-weight:700;
+}
+.skip:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(28,42,74,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(217,164,65,.32);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.06em;color:#fff;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent),#a97a22);
+  display:grid;place-items:center;color:#1c2a4a;font-size:1rem;font-weight:900;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:#dfe5f3;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(217,164,65,.18);color:#fff}
+.nav a.active{background:var(--accent);color:#1c2a4a;font-weight:700}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(217,164,65,.55);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;padding:.28rem .5rem .28rem .85rem;
+}
+.search-box input{
+  border:0;background:transparent;color:#fff;font-size:.9rem;width:9.5rem;padding:.25rem 0;
+  font-family:inherit;
+}
+.search-box input::placeholder{color:#b8c2d8}
+.search-box button{
+  border:0;background:var(--accent);color:#1c2a4a;border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--accent-2)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(19,29,52,.94) 0%,rgba(28,42,74,.86) 48%,rgba(28,42,74,.55) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:5.5rem 0 4.5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(217,164,65,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2}
+.hero-inner{max-width:44rem}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent-2);border:1px solid rgba(217,164,65,.45);border-radius:999px;
+  padding:.28rem .9rem;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5vw,3.15rem);line-height:1.22;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{color:var(--accent-2);font-style:normal}
+.hero p.lead{font-size:clamp(.98rem,2.2vw,1.12rem);color:#dbe3f2;margin:0 0 1.9rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.4rem}
+.btn{
+  display:inline-block;padding:.78rem 1.6rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#1c2a4a;box-shadow:0 10px 24px rgba(217,164,65,.34)}
+.btn-primary:hover{background:var(--accent-2);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;max-width:40rem}
+.hero-stats div{border-left:2px solid rgba(217,164,65,.6);padding-left:.85rem}
+.hero-stats b{display:block;font-size:clamp(1.15rem,2.6vw,1.6rem);color:#fff;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#c3cde3}
+
+/* ---------- Sections ---------- */
+section{padding:4.2rem 0}
+section:nth-child(even){background:var(--surface)}
+.section-head{max-width:48rem;margin-bottom:2.4rem}
+.section-head h2{
+  font-size:clamp(1.4rem,3.2vw,2rem);margin:0 0 .7rem;font-weight:800;
+  color:var(--primary);letter-spacing:.01em;
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,var(--accent),var(--accent-2));margin-top:.7rem;
+}
+.section-head p{margin:0;color:var(--muted);font-size:1rem}
+.tagline{color:var(--accent);font-weight:700;font-size:.86rem;letter-spacing:.18em;text-transform:uppercase;display:block;margin-bottom:.5rem}
+
+/* feature grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+section:nth-child(even) .card{background:var(--bg)}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(217,164,65,.7)}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));color:var(--accent-2);
+  font-size:1.2rem;margin-bottom:1rem;font-weight:800;
+}
+.card h3{margin:0 0 .55rem;font-size:1.08rem;color:var(--primary)}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* media rows */
+.media-row{display:grid;grid-template-columns:1.05fr 1fr;gap:2.4rem;align-items:center}
+.media-row.reverse .media-text{order:2}
+.media-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.media-figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.media-figure:hover img{transform:scale(1.04)}
+.media-text h3{font-size:1.28rem;color:var(--primary);margin:0 0 .8rem}
+.media-text p{color:var(--muted);margin:0 0 1rem;font-size:.97rem}
+.checklist{display:grid;gap:.5rem;margin:1.1rem 0 0}
+.checklist li{display:flex;gap:.6rem;font-size:.94rem;color:var(--text)}
+.checklist li::before{
+  content:"◆";color:var(--accent);font-size:.72rem;line-height:1.9;flex:0 0 auto;
+}
+
+/* filter tabs */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+.filter-btn{
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--accent);color:var(--primary)}
+.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+
+/* case cards */
+.case-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+section:nth-child(even) .case-card{background:var(--bg)}
+.case-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.case-card img{aspect-ratio:16/9;object-fit:cover}
+.case-body{padding:1.25rem 1.25rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.case-body span.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:#1c2a4a;
+  background:var(--accent-2);border-radius:999px;padding:.16rem .7rem;margin-bottom:.6rem;align-self:flex-start;
+}
+.case-body h3{font-size:1.04rem;margin:0 0 .5rem;color:var(--primary)}
+.case-body p{font-size:.9rem;color:var(--muted);margin:0 0 1rem;flex:1}
+.case-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.85rem}
+.chip-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:transparent;color:var(--muted);border-radius:999px;padding:.3rem .78rem;
+  cursor:pointer;font-family:inherit;font-size:.83rem;transition:all .18s;
+}
+.chip-btn:hover{border-color:var(--accent);color:var(--primary)}
+.chip-btn.liked{background:#fdeaea;border-color:#e07171;color:#b93b3b}
+.chip-btn.saved{background:#e9f4ec;border-color:#6dae83;color:#2e7d4f}
+.chip-btn.copied{background:#eaf0fd;border-color:#6f8fd6;color:#2f4d95}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;counter-reset:step}
+.step{
+  position:relative;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.9rem 1.3rem 1.3rem;counter-increment:step;
+}
+section:nth-child(even) .step{background:var(--surface)}
+.step::before{
+  counter-increment:none;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-16px;left:1.15rem;background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:var(--accent-2);font-weight:900;font-size:.9rem;padding:.28rem .72rem;border-radius:10px;
+  box-shadow:var(--shadow);
+}
+.step h3{font-size:1rem;margin:.5rem 0 .45rem;color:var(--primary)}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* pricing */
+.plans{counter-reset:none}
+.plan{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.8rem 1.5rem;display:flex;flex-direction:column;position:relative;transition:transform .2s,box-shadow .2s;
+}
+section:nth-child(even) .plan{background:var(--bg)}
+.plan:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.plan.hot{border-color:var(--accent);box-shadow:var(--shadow)}
+.plan.hot::after{
+  content:"人气之选";position:absolute;top:-13px;right:1.2rem;background:var(--accent);color:#1c2a4a;
+  font-size:.74rem;font-weight:800;padding:.22rem .8rem;border-radius:999px;
+}
+.plan h3{margin:0 0 .3rem;font-size:1.1rem;color:var(--primary)}
+.plan .price{font-size:1.7rem;font-weight:800;color:var(--primary);line-height:1.3}
+.plan .price small{font-size:.82rem;font-weight:500;color:var(--muted);margin-left:.25rem}
+.plan ul{display:grid;gap:.45rem;margin:1rem 0 1.4rem;font-size:.9rem;color:var(--muted);flex:1}
+.plan ul li::before{content:"✓ ";color:var(--accent);font-weight:800}
+
+/* article list */
+.post-list{display:grid;gap:1.1rem}
+.post{
+  display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;
+  background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;
+  transition:transform .18s,box-shadow .18s;
+}
+section:nth-child(even) .post{background:var(--surface)}
+.post:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.post img{border-radius:11px;aspect-ratio:4/3;object-fit:cover}
+.post h3{margin:0 0 .35rem;font-size:1rem;color:var(--primary)}
+.post p{margin:0;font-size:.88rem;color:var(--muted)}
+.post .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+section:nth-child(even) .faq-item{background:var(--surface)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font-family:inherit;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--primary);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--surface-2)}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  font-size:.92rem;color:var(--muted);
+}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary) 0%,var(--primary-2) 60%,#3b5590 100%);
+  color:#fff;border-radius:var(--radius);padding:2.8rem 2rem;display:grid;
+  grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{font-size:clamp(1.3rem,3vw,1.8rem);margin:0 0 .8rem}
+.cta-band p{color:#d3dcef;margin:0;font-size:.96rem}
+.cta-form{display:grid;gap:.7rem}
+.cta-form input{
+  border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;
+  border-radius:10px;padding:.7rem .9rem;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#c2cde4}
+.cta-form input:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.16)}
+.form-msg{font-size:.84rem;color:var(--accent-2);min-height:1.2rem}
+
+/* footer */
+.site-footer{background:#141d33;color:#c3cde3;padding:3.2rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer a:hover{color:var(--accent-2)}
+.site-footer ul{display:grid;gap:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93a0bc;
+}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:var(--accent-2);border:1px solid rgba(217,164,65,.6);
+  display:grid;place-items:center;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .28s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--primary-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;
+  transition:all .28s;z-index:150;border:1px solid rgba(217,164,65,.55);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .search-box input{width:7.5rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#1c2a4a;
+    border-bottom:2px solid var(--accent);padding:0 1rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav.open{max-height:520px;padding:1rem}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .search-box{order:3;margin-left:auto;padding:.22rem .4rem .22rem .75rem}
+  .search-box input{width:6.5rem;font-size:.85rem}
+  .hero{padding:3.6rem 0 3rem}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+  section{padding:3.2rem 0}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .media-row{grid-template-columns:1fr;gap:1.5rem}
+  .media-row.reverse .media-text{order:0}
+  .steps{grid-template-columns:1fr}
+  .post{grid-template-columns:1fr}
+  .post img{aspect-ratio:16/8}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{padding:2rem 1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"天篷影院",
+  "alternateName":"天篷影院私人影音空间",
+  "url":"https://www.tianpengyingyuan.example/",
+  "description":"天篷影院提供私人影院、家庭影院整体设计与影院加盟服务，涵盖声学处理、影音设备集成与沉浸式观影系统。",
+  "foundingDate":"2013",
+  "areaServed":"中国大陆",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户咨询",
+    "telephone":"+86-400-800-0000",
+    "availableLanguage":"中文"
+  },
+  "sameAs":["https://www.tianpengyingyuan.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天篷影院官网",
+  "url":"https://www.tianpengyingyuan.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tianpengyingyuan.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="天篷影院 首页">
+      <span class="mark" aria-hidden="true">篷</span>天篷影院
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">品牌介绍</a></li>
+        <li><a href="#solutions" class="nav-link">影院方案</a></li>
+        <li><a href="#cases" class="nav-link">实景案例</a></li>
+        <li><a href="#process" class="nav-link">服务流程</a></li>
+        <li><a href="#plans" class="nav-link">套餐与加盟</a></li>
+        <li><a href="#news" class="nav-link">影音资讯</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索案例/方案" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="eyebrow">私人影院 · 家庭影院 · 沉浸式空间</span>
+        <h1>天篷影院，把<em>电影院</em>搬进你的生活</h1>
+        <p class="lead">从声学结构、屏幕视角到灯光氛围，天篷影院以十二年的影音空间经验，为家庭客厅、别墅影音室与城市商业mini影吧提供从设计到交付的一体化私人影院方案，让每一次观影都拥有量身定制的沉浸感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solutions">查看影院方案</a>
+          <a class="btn btn-ghost" href="#cases">浏览实景案例</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 年</b><span>影音空间经验</span></div>
+          <div><b>860+</b><span>交付影院项目</span></div>
+          <div><b>36 城</b><span>服务覆盖城市</span></div>
+          <div><b>4.9 分</b><span>客户满意度评价</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Brand Story</span>
+        <h2>天篷影院：让专业声学走进寻常人家</h2>
+        <p>天篷影院成立于2013年，专注私人影院与家庭影院整体解决方案。我们相信，好的观影体验不取决于房间大小，而取决于每一处是否被认真对待——从墙体的吸音比例，到主音箱与人耳的水平高度。</p>
+      </div>
+      <div class="media-row">
+        <div class="media-figure">
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=1100&q=70" alt="天篷影院团队在声学测试室内进行私人影院调试" loading="lazy" width="1100" height="688">
+        </div>
+        <div class="media-text">
+          <h3>从一间影音室开始的坚持</h3>
+          <p>初创时期，天篷影院团队只做一件事：把广州一间三十平米的老房改造成业余发烧友都愿意留下来听音的私家影厅。第一次完整验证了“吸音、扩散、反射”三段式声学处理的可行性，也由此确立了天篷影院日后所有家庭影院项目的技术底色。</p>
+          <p>随着私人影院需求从别墅蔓延至普通三居室，我们逐步把复杂的专业系统简化为可复制的模块化方案，并用标准化施工与可视化验收，让客户在不懂专业术语的情况下，也能判断一间影院到底做得好不好。</p>
+          <ul class="checklist">
+            <li>自建声学材料实验室，实测各类板材吸音系数</li>
+            <li>影音工程师与室内设计师双轨协作，方案同步交付</li>
+            <li>所有设备提供原厂授权与三年质保</li>
+            <li>交付后提供年度校准与设备巡检服务</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Solutions</span>
+        <h2>天篷影院五大核心能力</h2>
+        <p>一间合格的私人影院，需要在声学、光学、电气、内容与运营五个维度同时达标。天篷影院把看似分散的环节整合为一套可交付的完整系统。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">声</div>
+          <h3>全屋声学处理</h3>
+          <p>针对房间长宽高比例计算驻波位置，配置低频陷阱、吸音板与扩散体，把家庭影院常见的回声、轰鸣与声像模糊问题在设计阶段就解决掉。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">幕</div>
+          <h3>大屏与视角设计</h3>
+          <p>根据观影距离确定 100 至 180 英寸屏幕尺寸，控制水平视角在 36° 到 50° 之间，避免长时间观影的视觉疲劳，并兼顾 4K 与 8K 片源解析力。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">电</div>
+          <h3>弱电与供电规划</h3>
+          <p>独立影院回路、稳定接地与线材预埋路径同步设计，规避投影与功放之间的电磁干扰，让私人影院在高负载播放时依旧干净稳定。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">源</div>
+          <h3>片源与媒体系统</h3>
+          <p>支持流媒体平台与本地 NAS 影库双通道管理，自动化海报墙与场景联动，一键完成“观影模式”“音乐模式”“待机模式”的切换。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">光</div>
+          <h3>氛围灯光与遮光</h3>
+          <p>无眩光隐藏灯带、地面引导灯与电动遮光帘联动，让放映前、放映中、散场后的三段光环境自然过渡，强化沉浸式观影的仪式感。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">维</div>
+          <h3>交付后的长期维护</h3>
+          <p>每年一次免费声学校准，投影灯泡寿命与滤网提醒托管，设备固件统一升级，让家庭影院在五到八年后仍然保持出厂时的表现水准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Real Projects</span>
+        <h2>天篷影院实景案例</h2>
+        <p>以下项目覆盖独栋别墅、城市公寓与商业 mini 影吧三类场景，均可按空间与预算调整。使用筛选快速定位你关心的私人影院类型。</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="案例分类筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部案例</button>
+        <button class="filter-btn" data-filter="villa" role="tab" aria-selected="false">别墅影音室</button>
+        <button class="filter-btn" data-filter="apartment" role="tab" aria-selected="false">公寓客厅影院</button>
+        <button class="filter-btn" data-filter="commercial" role="tab" aria-selected="false">商业影吧</button>
+      </div>
+      <div class="grid grid-3" id="caseGrid">
+        <article class="case-card" data-cat="villa">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="杭州西溪别墅天篷影院私人影音室，150英寸透声幕与嵌入式音箱" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <span class="tag">别墅影音室</span>
+            <h3>杭州西溪 · 42㎡ 独立影音室</h3>
+            <p>层高 3.2 米的地下空间，采用 150 英寸透声幕与 7.2.4 全景声配置，后墙做深色扩散处理，观影舒适不压抑。</p>
+            <div class="case-actions">
+              <button class="chip-btn" data-like aria-label="点赞该案例">♥ <span class="num">126</span></button>
+              <button class="chip-btn" data-save aria-label="收藏该案例">☆ 收藏</button>
+              <button class="chip-btn" data-copy aria-label="复制案例链接">⤴ 复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="apartment">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="上海公馆客厅改造的天篷影院家庭影院，吊装投影与吸音墙面" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <span class="tag">公寓客厅影院</span>
+            <h3>上海浦东 · 26㎡ 客厅影院</h3>
+            <p>不做拆改、不降层高，用可移动吸音墙面与吊装投影完成改造，客厅与家庭影院一键切换，适合三代同住。</p>
+            <div class="case-actions">
+              <button class="chip-btn" data-like aria-label="点赞该案例">♥ <span class="num">98</span></button>
+              <button class="chip-btn" data-save aria-label="收藏该案例">☆ 收藏</button>
+              <button class="chip-btn" data-copy aria-label="复制案例链接">⤴ 复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="commercial">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="成都商业街区天篷影院mini影吧包厢内部，双人沙发与氛围灯" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <span class="tag">商业影吧</span>
+            <h3>成都太古里 · 群组 mini 影吧</h3>
+            <p>六个主题包厢短工期交付，统一媒体后台管理片源与播放排期，单间改造投入可在较短时间内通过观影与包场回收。</p>
+            <div class="case-actions">
+              <button class="chip-btn" data-like aria-label="点赞该案例">♥ <span class="num">173</span></button>
+              <button class="chip-btn" data-save aria-label="收藏该案例">☆ 收藏</button>
+              <button class="chip-btn" data-copy aria-label="复制案例链接">⤴ 复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="villa">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="苏州独栋别墅天篷影院地下室私人影院，深蓝主题墙面与灯带" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <span class="tag">别墅影音室</span>
+            <h3>苏州园区 · 地下室双层隔音影院</h3>
+            <p>采用房中房隔音结构与浮筑地板，主音箱嵌入墙体节省过道空间，低频下潜与邻里隔声同时兼顾。</p>
+            <div class="case-actions">
+              <button class="chip-btn" data-like aria-label="点赞该案例">♥ <span class="num">64</span></button>
+              <button class="chip-btn" data-save aria-label="收藏该案例">☆ 收藏</button>
+              <button class="chip-btn" data-copy aria-label="复制案例链接">⤴ 复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="apartment">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=70" alt="深圳小户型公寓天篷影院家庭影院，壁挂投影与隐藏式音箱" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <span class="tag">公寓客厅影院</span>
+            <h3>深圳南山 · 19㎡ 紧凑型影院</h3>
+            <p>以 100 英寸电动幕搭配回音壁 Soundbar 与无线低音炮，控制预算的同时保留天空声道，让家庭影院真正可用。</p>
+            <div class="case-actions">
+              <button class="chip-btn" data-like aria-label="点赞该案例">♥ <span class="num">87</span></button>
+              <button class="chip-btn" data-save aria-label="收藏该案例">☆ 收藏</button>
+              <button class="chip-btn" data-copy aria-label="复制案例链接">⤴ 复制</button>
+            </div>
+          </div>
+        </article>
+        <article class="case-card" data-cat="commercial">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="武汉文创园天篷影院私享放映厅，阶梯座位与专业放映设备" loading="lazy" width="800" height="450">
+          <div class="case-body">
+            <span class="tag">商业影吧</span>
+            <h3>武汉光谷 · 影迷私享放映厅</h3>
+            <p>24 座位阶梯式布局，兼顾小型首映与沙龙分享，配备专业放映与调音台，可由店方自主完成日常场次编排。</p>
+            <div class="case-actions">
+              <button class="chip-btn" data-like aria-label="点赞该案例">♥ <span class="num">141</span></button>
+              <button class="chip-btn" data-save aria-label="收藏该案例">☆ 收藏</button>
+              <button class="chip-btn" data-copy aria-label="复制案例链接">⤴ 复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterEmpty" hidden style="margin-top:1.4rem;color:var(--muted)">没有匹配的案例，试试其他分类。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Workflow</span>
+        <h2>天篷影院四步交付流程</h2>
+        <p>我们把一项私人影院工程拆成可被检验的四个阶段，每一步都有明确的交付物，客户无需猜测进度与质量。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求与现场勘测</h3>
+          <p>上门测量房间尺寸、结构承重与电路条件，确认观影人数、片源偏好与预算区间，形成初步的私人影院可行性说明。</p>
+        </article>
+        <article class="step">
+          <h3>方案与声学仿真</h3>
+          <p>输出平面布局、屏幕视角、音箱点位与吸音扩散配比图，必要时进行声学建模，提前判断低频驻波与混响时间。</p>
+        </article>
+        <article class="step">
+          <h3>施工与设备集成</h3>
+          <p>自有施工班组进场，按图完成基层处理、线材预埋与吊装固定，设备进场后统一上电调试，分项验收签字。</p>
+        </article>
+        <article class="step">
+          <h3>校准与长期维护</h3>
+          <p>完成声压级平衡、投影色彩校准与媒体系统配置，交付使用手册，并在之后每年提供一次免费上门巡检校准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Plans &amp; Partnership</span>
+        <h2>家庭影院套餐与影院加盟支持</h2>
+        <p>不同空间对应不同预算区间。以下为天篷影院常见的三类私人影院配置，同时开放城市合伙人加盟，共享选型、施工与运营支持。</p>
+      </div>
+      <div class="grid grid-3 plans">
+        <div class="plan">
+          <h3>轻享客厅影院</h3>
+          <div class="price">3.8 万<small>起 / 套</small></div>
+          <ul>
+            <li>100 英寸电动抗光幕</li>
+            <li>4K 智能投影主机</li>
+            <li>5.1 声道无线环绕系统</li>
+            <li>基础吸音墙面与灯光联动</li>
+            <li>一年内两次上门调试</li>
+          </ul>
+          <a class="btn btn-ghost" href="#cta" style="border-color:var(--line);color:var(--primary)">咨询该方案</a>
+        </div>
+        <div class="plan hot">
+          <h3>标准家庭影院</h3>
+          <div class="price">9.6 万<small>起 / 套</small></div>
+          <ul>
+            <li>130 英寸透声银幕</li>
+            <li>7.2.4 全景声功放与音箱</li>
+            <li>隔音吊顶与扩散体处理</li>
+            <li>NAS 影库与自动化场景</li>
+            <li>三年质保与年度校准</li>
+          </ul>
+          <a class="btn btn-primary" href="#cta">咨询该方案</a>
+        </div>
+        <div class="plan">
+          <h3>旗舰定制 / 影院加盟</h3>
+          <div class="price">面议<small>按项目评估</small></div>
+          <ul>
+            <li>户型级独立声学设计与仿真</li>
+            <li>160 英寸以上大屏或曲面幕</li>
+            <li>独立影音配电与专业调音台</li>
+            <li>城市合伙人培训与门店落地</li>
+            <li>品牌物料与片源运营支持</li>
+          </ul>
+          <a class="btn btn-ghost" href="#cta" style="border-color:var(--line);color:var(--primary)">获取评估</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">Insights</span>
+        <h2>影音空间资讯与实用解析</h2>
+        <p>整理天篷影院团队在一线项目中反复遇到的真实疑问，帮助你在做决定之前先建立起对家庭影院与私人影院的判断标准。</p>
+      </div>
+      <div class="post-list">
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=500&q=70" alt="家庭影院吸音板与扩散体安装示意，说明私人影院声学处理" loading="lazy" width="500" height="375">
+          <div>
+            <div class="meta">声学 · 2026年11月</div>
+            <h3>客厅改家庭影院，吸音是不是越多越好？</h3>
+            <p>恰恰相反。过量吸音会让房间听感变得干瘪、对白失去厚度。天篷影院通常按墙面面积的三成左右布置吸音，其余以扩散体过渡，保留适度的早期反射，让观影时的对白清晰而不生硬。</p>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=500&q=70" alt="私人影院投影仪与银幕的安装距离测量，展示大屏视角控制" loading="lazy" width="500" height="375">
+          <div>
+            <div class="meta">光学 · 2026年10月</div>
+            <h3>投影距离与观看距离，怎样配对才舒服？</h3>
+            <p>屏幕越大并不代表体验越好。经验上，观看距离约为屏幕对角线长度的 1.3 至 1.8 倍较为合适。天篷影院在做客厅影院规划时，会先把沙发位置定下来，再反推屏幕尺寸与投影安装点，避免后期只能靠缩小画面迁就。</p>
+          </div>
+        </article>
+        <article class="post">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=500&q=70" alt="天篷影院商业影吧门店的灯光氛围与观影包厢走廊" loading="lazy" width="500" height="375">
+          <div>
+            <div class="meta">运营 · 2026年9月</div>
+            <h3>小型影吧怎么做，才能不陷入价格竞争？</h3>
+            <p>单纯比票价很难持续。天篷影院建议从主题包厢、包场服务与内容活动三处建立差异：以影迷分享场次形成固定客流，用舒适度而非低价留住回头客，才是私人影院加盟店能长久经营的路径。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>天篷影院常见问题</h2>
+        <p>关于施工周期、预算分配与后期维护，这些是客户在咨询私人影院方案时最关心的问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通三居室能做私人影院吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。二十平米左右的客厅或次卧，通过吸音墙面、100 至 120 英寸电动幕和 5.1 声道系统，就能形成可用的家庭影院。天篷影院会优先考虑不拆改、不降层高的方案，家具与观影功能并存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一套家庭影院从签约到交付要多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>轻享客厅影院一般 7 至 12 个工作日，标准家庭影院含声学施工约 3 至 5 周，别墅独立影音室因涉及隔音结构，通常在 6 至 10 周。具体以现场条件与设备排期为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">装修已经做完了还能加装影院吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但需要取舍。明装线槽、外露吸音板与壁挂投影是常见做法。天篷影院会先评估走线路径与承重条件，尽量用同色线槽与贴墙吸音饰面把影响降到最低。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算里，设备和声学该怎样分配？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>经验比例大约设备占六成、声学与施工占四成。若房间本身就比较“硬”，声学投入可以再提高一些。天篷影院不建议为了追求旗舰音箱而压缩声学部分，那往往是家庭影院体验不达预期的主因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">加盟天篷影院需要满足哪些条件？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需要具备合法经营场所、符合消防与经营许可要求，并愿意接受统一的施工标准与设备清单。天篷影院提供选址评估、包间设计与人员培训，加盟店可按自身场地规模选择两至六个包厢的组合。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>预约天篷影院上门勘测</h2>
+          <p>留下联系方式，影音顾问会在一个工作日内与你确认房型、预算区间与可落地的私人影院方案，并附上同类实景案例参考。</p>
+        </div>
+        <form class="cta-form" id="ctaForm">
+          <input type="text" id="ctaName" placeholder="您的称呼" aria-label="您的称呼" required>
+          <input type="tel" id="ctaPhone" placeholder="手机号码" aria-label="手机号码" required>
+          <button type="submit" class="btn btn-primary">提交预约</button>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>天篷影院</h4>
+        <p>专注私人影院与家庭影院整体解决方案，从声学设计、设备集成到后期校准，为家庭与商业空间打造沉浸式观影环境。服务覆盖全国多个城市的别墅影音室与客厅影院项目。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#solutions">影院方案</a></li>
+          <li><a href="#cases">实景案例</a></li>
+          <li><a href="#plans">套餐与加盟</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务项目</h4>
+        <ul>
+          <li><a href="#solutions">别墅影音室设计</a></li>
+          <li><a href="#solutions">客厅家庭影院改造</a></li>
+          <li><a href="#solutions">商业 mini 影吧</a></li>
+          <li><a href="#plans">城市合伙人加盟</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>咨询热线：400-800-0000</li>
+          <li>工作时间：周一至周六 9:00–18:30</li>
+          <li>体验中心：天篷影院影音生活馆</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天篷影院 · 私人影院与家庭影院解决方案</span>
+      <span>家庭影院 · 私人影院设计 · 沉浸式观影空间</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* ---- 搜索过滤（真实前端过滤） ---- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var caseCards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case-card'));
+  var postEls = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var filterEmpty = document.getElementById('filterEmpty');
+  var currentCat = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    caseCards.forEach(function(card){
+      var text = card.textContent.toLowerCase() + ' ' + (card.querySelector('img') ? card.querySelector('img').alt.toLowerCase() : '');
+      var matchCat = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterEmpty.hidden = visible !== 0;
+
+    postEls.forEach(function(post){
+      var t = post.textContent.toLowerCase() + ' ' + (post.querySelector('img') ? post.querySelector('img').alt.toLowerCase() : '');
+      post.style.display = (!q || t.indexOf(q) !== -1) ? '' : 'none';
+    });
+
+    if(q){
+      if(visible > 0 || document.querySelectorAll('.post:not([style*="none"])').length > 0){
+        showToast('已按“' + q + '”筛选相关内容');
+      } else {
+        showToast('未找到“' + q + '”，试试“别墅”“投影”“声学”');
+      }
+    }
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+    var target = document.getElementById('cases');
+    if(target && searchInput.value.trim()){ target.scrollIntoView({behavior:'smooth'}); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilters(); }
+  });
+
+  /* ---- 分类筛选 ---- */
+  filterButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterButtons.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      currentCat = btn.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  /* ---- 点赞 / 收藏 / 复制 ---- */
+  document.querySelectorAll('#caseGrid .case-card').forEach(function(card){
+    var likeBtn = card.querySelector('[data-like]');
+    var saveBtn = card.querySelector('[data-save]');
+    var copyBtn = card.querySelector('[data-copy]');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var num = likeBtn.querySelector('.num');
+        var count = parseInt(num.textContent, 10);
+        if(likeBtn.classList.contains('liked')){
+          num.textContent = count - 1;
+          likeBtn.classList.remove('liked');
+          showToast('已取消点赞');
+        } else {
+          num.textContent = count + 1;
+          likeBtn.classList.add('liked');
+          showToast('感谢点赞，已记录你的喜好');
+        }
+      });
+    }
+
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var on = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        showToast(on ? '已收藏该案例，可在个人中心查看' : '已取消收藏');
+      });
+    }
+
+    if(copyBtn){
+      copyBtn.addEventListener('click', function(){
+        var title = card.querySelector('h3') ? card.querySelector('h3').textContent : '天篷影院案例';
+        var link = location.href.split('#')[0] + '#cases';
+        var done = function(){
+          copyBtn.classList.add('copied');
+          showToast('案例链接已复制：' + title);
+          setTimeout(function(){ copyBtn.classList.remove('copied'); }, 1600);
+        };
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(done).catch(done);
+        } else {
+          var ta = document.createElement('textarea');
+          ta.value = link; document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch(err){}
+          document.body.removeChild(ta);
+          done();
+        }
+      });
+    }
+  });
+
+  /* ---- FAQ 展开折叠 ---- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(f){
+        f.classList.remove('open');
+        var q = f.querySelector('.faq-q');
+        if(q) q.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---- 预约表单反馈 ---- */
+  var ctaForm = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('ctaName').value.trim();
+    var phone = document.getElementById('ctaPhone').value.trim();
+    if(!name || !/^1\d{10}$/.test(phone.replace(/\D/g,''))){
+      formMsg.textContent = '请填写称呼并输入正确的 11 位手机号码。';
+      return;
+    }
+    formMsg.textContent = name + ' 您好，预约已提交，影音顾问将在一个工作日内与您联系。';
+    ctaForm.reset();
+    showToast('预约信息已提交成功');
+  });
+
+  /* ---- 回到顶部 + 导航高亮 ---- */
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function onScroll(){
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if(y > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    var activeIdx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop - 120 <= y){ activeIdx = i; }
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === activeIdx);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 图片加载容错 ---- */
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      img.style.background = 'linear-gradient(135deg,#1c2a4a,#2a3f6b)';
+      img.removeAttribute('src');
+    });
+  });
+})();
+</script>
+</body>
+  </html>
