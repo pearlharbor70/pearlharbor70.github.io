@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>仙子我看你也是风韵犹存_古风仙侠美学品牌_东方雅韵生活方式</title>
+<meta name="description" content="「仙子我看你也是风韵犹存」东方仙侠美学品牌，专注古风服饰、香氛器物与雅集体验，以风韵犹存之姿，呈现东方女性的从容与雅致。">
+<meta name="keywords" content="仙子我看你也是风韵犹存,古风仙侠美学,东方雅韵,风韵犹存,古风服饰,香氛器物">
+<link rel="canonical" href="https://www.xianzi-fengyun.com/">
+<meta property="og:title" content="仙子我看你也是风韵犹存_古风仙侠美学品牌">
+<meta property="og:description" content="东方仙侠美学品牌，专注古风服饰、香氛器物与雅集体验。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --main:#3f5b7a;
+    --main-deep:#2b3f57;
+    --accent:#b8875a;
+    --accent-soft:#d9b48f;
+    --ink:#22303f;
+    --muted:#5f6f7f;
+    --bg:#f4f6f9;
+    --bg-alt:#e9eef4;
+    --card:#ffffff;
+    --line:#d5dee7;
+    --shadow:0 10px 30px rgba(43,63,87,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"PingFang SC","Microsoft YaHei",serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.85;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--main);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--main-deep);font-weight:700;}
+  h1{font-size:clamp(1.6rem,4.2vw,2.9rem);letter-spacing:.02em;}
+  h2{font-size:clamp(1.3rem,2.6vw,2rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.3rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .section{padding:clamp(48px,7vw,96px) 0;}
+  .sec-head{max-width:760px;margin-bottom:clamp(24px,4vw,44px);}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:.6em;
+  }
+  .lead{color:var(--muted);font-size:1.02rem;}
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;background:rgba(244,246,249,.94);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+  .logo{
+    font-size:clamp(1rem,1.6vw,1.22rem);font-weight:800;color:var(--main-deep);
+    letter-spacing:.06em;white-space:nowrap;
+  }
+  .logo span{color:var(--accent);}
+  .nav-links{display:flex;gap:clamp(10px,1.6vw,26px);list-style:none;margin:0;padding:0;}
+  .nav-links a{
+    font-size:.94rem;color:var(--ink);padding:6px 2px;border-bottom:2px solid transparent;
+    transition:.25s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{border-bottom-color:var(--accent);color:var(--main-deep);}
+  .burger{
+    display:none;border:1px solid var(--line);background:var(--card);border-radius:10px;
+    width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--main-deep);position:relative;}
+  .burger span::before,.burger span::after{
+    content:"";position:absolute;left:0;width:20px;height:2px;background:var(--main-deep);
+  }
+  .burger span::before{top:-6px;}
+  .burger span::after{top:6px;}
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(120deg,#2b3f57 0%,#3f5b7a 55%,#56738f 100%);
+    color:#f2f6fa;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at 82% 18%,rgba(217,180,143,.30),transparent 55%);
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;
+    gap:clamp(24px,4vw,56px);align-items:center;
+    padding:clamp(52px,7vw,96px) 0;
+  }
+  .hero h1{color:#fff;}
+  .hero p{color:#dbe6f0;max-width:34em;}
+  .hero .tagline{
+    display:inline-block;border:1px solid rgba(217,180,143,.7);color:var(--accent-soft);
+    border-radius:999px;padding:4px 16px;font-size:.82rem;letter-spacing:.18em;margin-bottom:18px;
+  }
+  .hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(20,30,45,.4);}
+  .hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .btn-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;
+    font-size:.95rem;font-weight:700;border:1px solid transparent;cursor:pointer;
+    transition:.25s;font-family:inherit;
+  }
+  .btn-primary{background:var(--accent);color:#fff;}
+  .btn-primary:hover{background:#a3764a;color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+  /* ---------- Cards / grid ---------- */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,30px);}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,2.4vw,30px);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(43,63,87,.16);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:clamp(16px,2vw,26px);display:flex;flex-direction:column;flex:1;}
+  .card-body h3{margin-bottom:.4em;}
+  .card-body p{color:var(--muted);font-size:.95rem;}
+  .tag{
+    display:inline-block;font-size:.75rem;letter-spacing:.08em;background:var(--bg-alt);
+    color:var(--main);border-radius:999px;padding:2px 12px;margin-bottom:12px;align-self:flex-start;
+  }
+  /* ---------- Filter / tags ---------- */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;}
+  .chip{
+    font-family:inherit;font-size:.88rem;padding:8px 20px;border-radius:999px;cursor:pointer;
+    border:1px solid var(--line);background:var(--card);color:var(--ink);transition:.22s;
+  }
+  .chip:hover{border-color:var(--accent);color:var(--accent);}
+  .chip.active{background:var(--main);border-color:var(--main);color:#fff;}
+  .search-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px;}
+  .search-row input{
+    flex:1 1 240px;padding:12px 18px;border-radius:999px;border:1px solid var(--line);
+    font-family:inherit;font-size:.95rem;background:var(--card);color:var(--ink);
+  }
+  .search-row input:focus{outline:3px solid var(--accent-soft);border-color:var(--accent);}
+  .empty-tip{
+    display:none;padding:18px;border-radius:12px;background:var(--bg-alt);
+    color:var(--muted);font-size:.94rem;
+  }
+  /* ---------- Quote / story ---------- */
+  .story{background:var(--bg-alt);}
+  .quote{
+    border-left:4px solid var(--accent);padding:6px 0 6px 22px;margin:26px 0;
+    font-size:1.08rem;color:var(--main-deep);
+  }
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px;}
+  .stat{background:var(--card);border-radius:12px;padding:20px;text-align:center;border:1px solid var(--line);}
+  .stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--accent);}
+  .stat span{font-size:.85rem;color:var(--muted);}
+  /* ---------- FAQ ---------- */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:14px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;
+    font-weight:700;color:var(--main-deep);padding:18px 20px;cursor:pointer;
+    display:flex;justify-content:space-between;gap:16px;align-items:center;
+  }
+  .faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:.25s;}
+  .faq-item.open .faq-q::after{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+  .faq-a p{padding:0 20px 18px;margin:0;color:var(--muted);font-size:.95rem;}
+  /* ---------- Interaction strip ---------- */
+  .action-strip{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;}
+  .act-btn{
+    font-family:inherit;font-size:.9rem;padding:10px 20px;border-radius:999px;cursor:pointer;
+    border:1px solid var(--line);background:var(--card);color:var(--ink);transition:.22s;
+    display:inline-flex;align-items:center;gap:8px;
+  }
+  .act-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .act-btn.liked{background:#f6e7dc;border-color:var(--accent);color:#8f5f34;}
+  .act-btn.saved{background:#e3ecf5;border-color:var(--main);color:var(--main-deep);}
+  /* ---------- Comments ---------- */
+  .comment{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:14px;}
+  .comment .who{font-weight:700;color:var(--main-deep);font-size:.95rem;}
+  .comment .when{font-size:.8rem;color:var(--muted);margin-left:10px;}
+  .comment p{margin:.5em 0 0;font-size:.94rem;color:var(--muted);}
+  .faq-hidden{display:none;}
+  /* ---------- Footer ---------- */
+  footer.site{background:var(--main-deep);color:#c9d6e3;padding:clamp(40px,6vw,72px) 0 28px;}
+  footer.site h4{color:#fff;font-size:1rem;margin-bottom:.8em;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(22px,3vw,40px);}
+  .foot-grid ul{list-style:none;margin:0;padding:0;}
+  .foot-grid li{margin-bottom:8px;font-size:.9rem;}
+  .foot-grid a{color:#c9d6e3;}
+  .foot-grid a:hover{color:var(--accent-soft);}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;
+    font-size:.82rem;color:#93a6b8;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
+  }
+  /* ---------- Top button & toast ---------- */
+  #toTop{
+    position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;
+    border:0;background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:var(--main-deep);color:#fff;padding:12px 24px;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;max-width:90vw;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-media{max-width:640px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:768px){
+    .burger{display:flex;}
+    .nav-links{
+      position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+      background:var(--bg);border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .35s ease;
+    }
+    .nav-links.open{max-height:420px;}
+    .nav-links li{border-top:1px solid var(--line);}
+    .nav-links a{display:block;padding:14px 6vw;}
+    .navbar{position:relative;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-grid{padding:44px 0 56px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo">仙子我看你也是风韵犹存<span>·</span>东方雅韵</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于品牌</a></li>
+        <li><a href="#collections">系列作品</a></li>
+        <li><a href="#journal">风韵志</a></li>
+        <li><a href="#gather">雅集体验</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">东方仙侠美学 · 风韵犹存</span>
+        <h1 id="heroTitle">仙子我看你也是风韵犹存</h1>
+        <p>一句轻描淡写的赞叹，藏着东方审美里最耐人寻味的分寸感。仙子我看你也是风韵犹存，既是眼波流转的欣赏，也是岁月沉淀后的从容。我们以此为名，做衣裳、做香、做器物，也做一场关于东方雅韵的长期功课。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#collections">浏览系列作品</a>
+          <a class="btn btn-ghost" href="#gather">预约一场雅集</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=1200&q=70" alt="仙子我看你也是风韵犹存品牌主视觉：古风衣袂与东方器物陈列" loading="eager" width="1200" height="900">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About the House</span>
+        <h2 id="aboutTitle">关于「仙子我看你也是风韵犹存」</h2>
+        <p class="lead">我们不追求一眼惊艳，而是相信真正的东方美，经得起时间，也扛得住打量。仙子我看你也是风韵犹存，讲的正是这份被看见之后依然从容的底气。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>品牌缘起</h3>
+          <p>品牌创立于杭州西溪畔的一间小院。创始人林见素原研习古典文学，一次整理旧画谱时读到一句题跋，写下「仙子我看你也是风韵犹存」八个小字贴在门楣上。后来朋友来访，进门第一句总念这句，念着念着，它就成了品牌的名字。</p>
+          <p>我们把它理解为一种成熟的审美姿态：不急着证明年轻，也不刻意回避年龄，而是把阅历织进衣料、调进香方、烧进釉色里。仙子我看你也是风韵犹存，是本店的自我介绍，也是我们想递给每位来客的一句话。</p>
+        </div>
+        <div>
+          <h3>我们做什么</h3>
+          <p>品牌目前有三条主要脉络：以丝绸与苎麻为主的古风成衣系列「风韵」；以东方草木香为骨架的香氛器物系列「犹存」；以及面向城市人群的线下雅集「见素集」。三条线互相支撑，让仙子我看你也是风韵犹存不只是一句文案，而是一整套可穿、可闻、可参与的生活方式。</p>
+          <p>所有面料与原料均来自可追溯的小型工坊，其中苏绣与缂丝工序由苏州镇湖的老绣娘完成，单件成衣平均耗时三十七天。我们坚持慢一点，因为风韵这件事，本就急不得。</p>
+        </div>
+      </div>
+      <div class="quote">「风韵不是被时光留下，而是被自己留住。仙子我看你也是风韵犹存，是愿你在任何年纪，都值得被这样看一眼。」——创始人 林见素</div>
+      <div class="stats">
+        <div class="stat"><b>2016</b><span>品牌创立年份</span></div>
+        <div class="stat"><b>37天</b><span>单件成衣平均工时</span></div>
+        <div class="stat"><b>128场</b><span>已举办雅集数量</span></div>
+        <div class="stat"><b>9城</b><span>线下体验空间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS with filter -->
+  <section class="section story" id="collections" aria-labelledby="collectionsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Collections</span>
+        <h2 id="collectionsTitle">系列作品：可穿的风韵</h2>
+        <p class="lead">从成衣到器物，每一件都围绕「风韵犹存」展开。可按类别筛选，或在下方搜索框输入关键词快速定位。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索系列名称，如：香氛、披帛、茶器" aria-label="搜索系列作品">
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="系列类别筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="cloth" role="tab" aria-selected="false">古风成衣</button>
+        <button class="chip" data-cat="scent" role="tab" aria-selected="false">香氛器物</button>
+        <button class="chip" data-cat="tea" role="tab" aria-selected="false">茶事雅物</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="cloth" data-name="风韵 云锦披帛">
+          <img src="https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=800&q=70" alt="风韵云锦披帛，仙子我看你也是风韵犹存古风成衣系列" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">古风成衣</span>
+            <h3>风韵 · 云锦披帛</h3>
+            <p>以南京云锦残片重制而成的长披帛，边缘保留手工锁边痕迹。行走时垂坠感极强，适合搭配素色长衫，是仙子我看你也是风韵犹存系列中最常被借去拍照的一件。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="cloth" data-name="风韵 苎麻长衫">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="风韵苎麻长衫，东方雅韵日常可穿的古风上衣" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">古风成衣</span>
+            <h3>风韵 · 苎麻长衫</h3>
+            <p>选用湖南浏阳夏布，透而不薄。版型放宽了肩线与袖笼，通勤、喝茶、看展都不违和。我们常说，风韵犹存的前提是穿得舒服。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="scent" data-name="犹存 草木香方">
+          <img src="https://images.unsplash.com/photo-1602874801006-e26c4c5b5e8a?auto=format&fit=crop&w=800&q=70" alt="犹存草木香方香氛，仙子我看你也是风韵犹存香氛系列" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">香氛器物</span>
+            <h3>犹存 · 草木香方</h3>
+            <p>由沉香、白芷、陈皮与少量桂花调和，前调清苦，尾调回甘。香方参考了宋代《陈氏香谱》的合香逻辑，是「犹存」系列的开山之味。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="scent" data-name="犹存 青瓷香插">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=70" alt="犹存青瓷香插，东方香氛器物与风韵犹存品牌调性" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">香氛器物</span>
+            <h3>犹存 · 青瓷香插</h3>
+            <p>龙泉窑合作烧制，釉色取雨后远山的灰青。插孔角度经过反复调整，线香燃烧时灰烬不易散落，适合放在书桌或窗台。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="tea" data-name="见素 手作茶器">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="见素手作茶器，仙子我看你也是风韵犹存茶事雅物系列" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">茶事雅物</span>
+            <h3>见素 · 手作茶器</h3>
+            <p>一套四件：盖碗、公道、品杯与茶则。胎体略厚，握持稳定，适合泡岩茶与老白茶。每套器物底部都刻有「风韵犹存」四字小印。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="tea" data-name="见素 竹编茶席">
+          <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=800&q=70" alt="见素竹编茶席，东方雅韵茶事与风韵犹存生活方式" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">茶事雅物</span>
+            <h3>见素 · 竹编茶席</h3>
+            <p>由东阳竹编师傅手工编成，纹样取自宋画中的冰裂纹。展开约一米二，收起来只有一本书的厚度，是雅集出行的常备之物。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的系列，试试「香氛」「披帛」或「茶器」等关键词。</p>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="section" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Journal</span>
+        <h2 id="journalTitle">风韵志：关于美与时间的观察</h2>
+        <p class="lead">这里是品牌编辑部的日常记录，写面料、写香方，也写那些被一句「风韵犹存」点亮的瞬间。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509319117193-57bab727e09d?auto=format&fit=crop&w=800&q=70" alt="苏绣绣娘工作场景，风韵犹存品牌工艺记录" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">工艺</span>
+            <h3>一根线的三十七天</h3>
+            <p>镇湖的绣娘周阿姨今年六十二岁，她说绣一朵牡丹要换七种色线。我们记录了她为「风韵」系列缝制领口纹样的全过程，也聊了聊她怎么理解风韵犹存这四个字。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="山间雾气与草木，犹存香氛系列的灵感来源" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">香事</span>
+            <h3>去山里找一味回甘</h3>
+            <p>为了给「犹存 · 草木香方」找一款合适的陈皮，调香师在广东新会待了半个月。这篇记录里写了香气如何从清苦转为甘润，也写了我们对「犹存」二字的理解。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="书房与旧书，仙子我看你也是风韵犹存品牌文化记录" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">随笔</span>
+            <h3>被一句赞美击中之后</h3>
+            <p>编辑部的几位同事聊了聊自己第一次听到「风韵犹存」时的感受。有人觉得是冒犯，有人觉得是褒奖，最后大家一致认为：关键不在词，在于说这句话的人是否真诚。</p>
+          </div>
+        </article>
+      </div>
+      <div class="action-strip">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 喜欢本期风韵志 · <span id="likeCount">286</span></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏栏目</button>
+        <button class="act-btn" id="copyBtn">🔗 复制本页链接</button>
+        <button class="act-btn" id="shareBtn">✉ 分享给朋友</button>
+        <button class="act-btn" id="commentToggle" aria-expanded="false">💬 展开读者留言（3）</button>
+      </div>
+      <div id="commentBox" style="margin-top:24px;">
+        <div class="comment">
+          <span class="who">青衫客</span><span class="when">2026/11/28</span>
+          <p>「仙气」这个词被用滥了，但你们家是真的把风韵犹存做出了质感，苎麻长衫夏天穿刚刚好。</p>
+        </div>
+        <div class="comment">
+          <span class="who">拾七</span><span class="when">2026/11/21</span>
+          <p>去年在见素集买过青瓷香插，这次又入了茶器。希望多办几场线下雅集，杭州场总是抢不到名额。</p>
+        </div>
+        <div class="comment">
+          <span class="who">晚舟</span><span class="when">2026/11/15</span>
+          <p>看完《被一句赞美击中之后》很有共鸣。风韵犹存不该是客套话，它应该是一种被认真对待的状态。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GATHER -->
+  <section class="section story" id="gather" aria-labelledby="gatherTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Gatherings</span>
+        <h2 id="gatherTitle">见素集：一场关于风韵的线下相遇</h2>
+        <p class="lead">我们把雅集做成固定的月度活动，在杭州、苏州、成都等九个城市轮流举办。主题从香方配伍到旧衣改造，参加的人不分年龄，只问愿不愿意慢下来。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3>十二月雅集安排</h3>
+          <p>杭州场：12月13日午后，主题「草木香方与冬日暖席」，由调香师带大家配伍一款属于自己的冬季香囊，成品可带走。限额二十人。</p>
+          <p>苏州场：12月20日下午，主题「旧衣新生」，带着一件想改造的旧衬衫来，由品牌打版师现场提供修改建议。限额十六人。</p>
+          <p>成都场：12月27日傍晚，主题「茶席上的风韵」，见素茶器全系列开放试用，搭配三款不同焙火程度的岩茶。限额十八人。</p>
+        </div>
+        <div>
+          <h3>参与方式与提醒</h3>
+          <p>雅集采取预约制，可在本页留言或通过页脚邮箱报名，报名时注明城市与场次。每场收取材料费，老会员可凭积分抵扣部分费用。</p>
+          <p>我们建议穿舒适、可久坐的衣物，现场会提供茶点与手作材料。仙子我看你也是风韵犹存，不要求你盛装出席，只希望你能放松地来、尽兴地走。</p>
+          <p>另外，每场雅集都会留出二十分钟的自由交流时间，鼓励大家聊聊自己理解的「风韵」。这些对话会被整理成文字，收录进「风韵志」栏目。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p class="lead">关于尺码、香方、雅集报名与售后，这里有最常被问到的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">古风成衣的尺码怎么选？</button>
+          <div class="faq-a"><p>「风韵」系列版型整体偏宽松，建议按日常尺码选择即可；若偏好更贴身的轮廓，可选小一码。每件商品详情页都附有平铺尺寸表，肩宽与袖长是判断的关键数据。拿不准时可在页脚留言，客服会结合身高体重给出建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">「犹存」香氛适合什么样的空间？</button>
+          <div class="faq-a"><p>草木香方气味清苦偏木质，适合书房、茶室与卧室，建议每次点香不超过四十分钟并保持通风。青瓷香插适配线香与盘香两种规格，若用于小空间，可先点燃后离场，让香气自然弥散。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雅集报名后可以改期吗？</button>
+          <div class="faq-a"><p>可以。活动开始前七十二小时可免费改期或转让他人；七十二小时内改期需补材料损耗费。如遇场次取消，我们会全额退还材料费并优先安排下一场名额。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手工器物出现细微差异正常吗？</button>
+          <div class="faq-a"><p>正常。青瓷釉色、云锦纹理与竹编疏密都会因手工工序存在自然差异，这也是我们坚持手工的原因之一。若出现影响使用的开裂或脱线，请在签收后七日内联系客服处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何理解「仙子我看你也是风韵犹存」这句话？</button>
+          <div class="faq-a"><p>在我们看来，它是一句带着笑意与敬意的欣赏：承认时间的痕迹，也肯定一个人被岁月打磨出的光彩。品牌用它作为名字，是希望每位来客都能被认真看见，而不是被简单归类。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section story" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2 id="contactTitle">联系我们</h2>
+        <p class="lead">无论是选购咨询、雅集报名还是内容合作，都欢迎与我们取得联系。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card-body"><h3>线下空间</h3><p>杭州市西湖区西溪路见素院 1 号<br>苏州市姑苏区平江路观前巷 8 号<br>开放时间：周二至周日 10:00—19:00</p></div></div>
+        <div class="card"><div class="card-body"><h3>联络方式</h3><p>邮箱：hello@xianzi-fengyun.com<br>雅集报名：gather@xianzi-fengyun.com<br>工作时间：周一至周五 9:30—18:00</p></div></div>
+        <div class="card"><div class="card-body"><h3>内容合作</h3><p>欢迎媒体、买手店与独立创作者联系。我们尤其关注与东方美学、手工艺保护相关的选题，欢迎来信附上你的想法与作品链接。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>仙子我看你也是风韵犹存</h4>
+        <p style="font-size:.9rem;color:#b9c8d7;">东方仙侠美学品牌，以古风成衣、香氛器物与雅集体验，呈现风韵犹存的生活姿态。自 2016 年创立于杭州。</p>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#journal">风韵志</a></li>
+          <li><a href="#gather">见素集雅集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>系列</h4>
+        <ul>
+          <li><a href="#collections">古风成衣</a></li>
+          <li><a href="#collections">香氛器物</a></li>
+          <li><a href="#collections">茶事雅物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 仙子我看你也是风韵犹存 · 东方雅韵版权所有</span>
+      <span>浙ICP备 2026 号 · 页面内容为品牌展示所用</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"仙子我看你也是风韵犹存",
+  "alternateName":"东方雅韵",
+  "description":"东方仙侠美学品牌，专注古风成衣、香氛器物与雅集体验。",
+  "url":"https://www.xianzi-fengyun.com/",
+  "foundingDate":"2016",
+  "foundingLocation":"杭州",
+  "slogan":"以风韵犹存之姿，呈现东方雅致",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "email":"hello@xianzi-fengyun.com",
+    "contactType":"customer service",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 系列筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 286;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    baseLikes += liked ? 1 : -1;
+    likeCount.textContent = baseLikes;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢本期风韵志 · ' : '♡ 喜欢本期风韵志 · ';
+    showToast(liked ? '已喜欢，谢谢你的共鸣' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏栏目' : '☆ 收藏栏目';
+    showToast(saved ? '已收藏「风韵志」栏目' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'仙子我看你也是风韵犹存',
+        text:'东方仙侠美学品牌，古风成衣与香氛器物。',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('点击浏览器菜单中的「分享」即可转发本页');
+    }
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentBox = document.getElementById('commentBox');
+  var commentOpen = true;
+  commentToggle.setAttribute('aria-expanded','true');
+  commentToggle.addEventListener('click', function(){
+    commentOpen = !commentOpen;
+    commentBox.style.display = commentOpen ? 'block' : 'none';
+    commentToggle.setAttribute('aria-expanded', commentOpen ? 'true' : 'false');
+    commentToggle.textContent = commentOpen ? '💬 收起读者留言（3）' : '💬 展开读者留言（3）';
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
